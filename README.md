@@ -34,11 +34,6 @@ A cross-platform HTTP/1.1 server (epoll on Linux, kqueue via epoll-shim on macOS
 - ~241,000 requests/s on a single worker with p99 latency below 0.5 ms (wrk, loopback)
 - 100 GoogleTest unit and end-to-end tests running under ASan, UBSan and TSan in GitHub Actions CI, plus libFuzzer fuzzing of the parser and a multi-stage Docker build
 
-### Other projects
-
-- **[MenadzerZadanQt](https://github.com/jakubstanisz/MenadzerZadanQt)**: Linux task manager in C++ and Qt 6 that reads `/proc` and `/sys` directly to monitor CPU, RAM, disk usage and CPU temperature in real time
-- **[SnakeGame](https://github.com/jakubstanisz/SnakeGame)** and **[Pong](https://github.com/jakubstanisz/Pong)**: real-time games in C++ with raylib, built around a game loop with collision detection and input handling
-
 ### Contact
 
 - Email: [jakubstanisz1@wp.pl](mailto:jakubstanisz1@wp.pl)
