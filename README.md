@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hello, I'm Jakub
 
-<!--
-**jakubstanisz/jakubstanisz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year Computer Science student at **AGH University of Krakow**, focused on modern **C++** (C++17, C++20), **systems programming** and **performance**.
+I'm interested in how software interacts with the operating system: event-driven I/O, concurrency, networking and Linux kernel interfaces.
 
-Here are some ideas to get you started:
+### Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+
+### Featured project
+
+**[high-performance-http-server](https://github.com/jakubstanisz/high-performance-http-server)** · C++20, epoll, CMake
+
+A cross-platform HTTP/1.1 server (epoll on Linux, kqueue via epoll-shim on macOS) with one event loop per worker thread and lock-free, single-thread ownership of each connection.
+
+- Zero-copy incremental request parser (`std::span`, `std::string_view`) with early size limits and scatter-gather I/O via `writev` with backpressure
+- ~241,000 requests/s on a single worker with p99 latency below 0.5 ms (wrk, loopback)
+- 100 GoogleTest unit and end-to-end tests running under ASan, UBSan and TSan in GitHub Actions CI, plus libFuzzer fuzzing of the parser and a multi-stage Docker build
+
+### Other projects
+
+- **[MenadzerZadanQt](https://github.com/jakubstanisz/MenadzerZadanQt)**: Linux task manager in C++ and Qt 6 that reads `/proc` and `/sys` directly to monitor CPU, RAM, disk usage and CPU temperature in real time
+- **[SnakeGame](https://github.com/jakubstanisz/SnakeGame)** and **[Pong](https://github.com/jakubstanisz/Pong)**: real-time games in C++ with raylib, built around a game loop with collision detection and input handling
+
+### Contact
+
+- Email: [jakubstanisz1@wp.pl](mailto:jakubstanisz1@wp.pl)
+- LinkedIn: [linkedin.com/in/jakub-staniszewski-87a7473b8](https://www.linkedin.com/in/jakub-staniszewski-87a7473b8/)
